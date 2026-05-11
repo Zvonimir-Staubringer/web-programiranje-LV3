@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- SEO meta tag: opisuje sadržaj stranice za tražilice -->
+  <meta name="description" content="Movie Database - stranica za prikazivanje filmova">
+  <!-- Pristupačnost: definira jezik i charset za screen readere -->
+  <meta name="theme-color" content="#1a3a5c">
+
+  <title>Cart</title>
+
+  <!-- Google Fonts - karakteristični fontovi -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles/cart.css">
+  <script src="/js/cartState.js"></script>
+</head>
+<body>
+    <header>
+		<h1 class="header-title">Your Cart</h1>
+	</header>
+    <div id="notification" class="notification"></div>
+	<!-- ==================== NAVIGATION ==================== -->
+	<nav aria-label="Primary navigation">
+		<ul class="nav-menu">
+			<li><a href="/">Home</a></li>
+			<li><a href="graph.html">Graphs</a></li>
+			<li><a href="/images">Images</a></li>
+			<li><a href="cart.html">Cart (<span id="cartCount">0</span>)</a></li>
+		</ul>
+	</nav>
+    <div class="cart-card">
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Title</th>
+                    <th>Remove</th>
+                </tr>
+            </thead>
+            <tbody id="cartBody"></tbody>
+        </table>
+
+        <button id="confirm">Confirm</button>
+    </div>
+    
+
+    <script src="/js/cart.js"></script>
+</body>
+</html>

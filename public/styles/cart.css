@@ -1,0 +1,131 @@
+/* ============================================
+   IMPORT ISTOG STILA KAO INDEX
+   ============================================ */
+@import url('style.css');
+
+/* ============================================
+   PAGE LAYOUT
+   ============================================ */
+body {
+  font-family: var(--font-tekst);
+  background: var(--boja-pozadina);
+  color: var(--boja-tekst);
+  min-height: 100vh;
+}
+
+/* Header već izgleda dobro jer vuče style.css */
+
+main {
+  max-width: 1000px;
+  margin: auto;
+  padding: var(--razmak);
+}
+
+/* ============================================
+   BACK BUTTON
+   ============================================ */
+.cta-button {
+  margin: 20px 0;
+}
+
+/* ============================================
+   TABLE WRAPPER (kao na indexu)
+   ============================================ */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  box-shadow: var(--sjena);
+  border-radius: var(--zaobljenje);
+  overflow: hidden;
+  background: var(--boja-kartica);
+  width: 100%;
+  max-width: 700px;     /* ključna linija */
+  margin: 20px auto;    /* centrirano */
+}
+
+#confirm {
+  display: block;
+  max-width: 700px;
+  margin: 20px auto;
+}
+
+thead {
+  background: var(--boja-akcent);
+}
+
+th, td {
+  padding: 12px;
+  text-align: left;
+}
+
+th {
+  color: white;
+  font-size: 0.9rem;
+}
+
+tbody tr:nth-child(even) {
+  background: rgba(255,255,255,0.05);
+}
+
+tbody tr:hover {
+  background: rgba(232,93,4,0.2);
+  transform: scale(1.01);
+}
+
+/* ============================================
+   REMOVE BUTTON
+   ============================================ */
+button {
+  background: var(--boja-akcent);
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: var(--zaobljenje);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: var(--boja-akcent-svijetla);
+}
+
+.cart-card {
+  background: var(--boja-kartica);
+  padding: 25px;
+  border-radius: var(--zaobljenje);
+  box-shadow: var(--sjena);
+  max-width: 750px;
+  margin: 30px auto;
+}
+
+/* ============================================
+   NOTIFICATION (isti kao index)
+   ============================================ */
+.notification {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: var(--boja-akcent);
+  color: white;
+  padding: 12px 18px;
+  border-radius: var(--zaobljenje);
+  box-shadow: var(--sjena);
+  opacity: 0;
+  transform: translateY(-20px);
+  transition: all 0.4s ease;
+  z-index: 999;
+}
+
+.notification.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 767px) {
+  table, thead, tbody, th, td, tr {
+    font-size: 0.85rem;
+  }
+}

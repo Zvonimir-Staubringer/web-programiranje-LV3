@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+	<!-- SEO: page description shown in search engine results -->
+	<meta name="description" content="Vizualni prikaz podataka o filmovima.">
+
+	<!-- SEO: keywords for search engine ranking -->
+	<meta name="keywords" content="movies, charts, movie ratings, genre statistics, cinema data">
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+  	<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="../styles/style_grafikon.css">
+  	<title>Movie Charts</title>
+	<script src="/js/cartState.js"></script>
+	<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+	<script src="https://unpkg.com/papaparse@5.4.1/papaparse.min.js"></script>
+</head>
+
+<body>
+	<!-- ==================== HEADER ==================== -->
+	<header>
+		<h1 class="header-title">Movie Charts</h1>
+	</header>
+	<!-- ==================== NAVIGATION ==================== -->
+	<nav aria-label="Primary navigation">
+		<ul class="nav-menu">
+			<li><a href="/">Home</a></li>
+			<li><a href="graph.html">Graphs</a></li>
+			<li><a href="/images">Images</a></li>
+			<li><a href="cart.html">Cart (<span id="cartCount">0</span>)</a></li>
+		</ul>
+	</nav>
+
+	<!-- ==================== MAIN ==================== -->
+	<main>
+		<section class="chart-section">
+			<h2>Movies by Genre</h2>
+			<canvas id="genreChart"></canvas>
+		</section>
+
+		<section class="chart-section-bar">
+			<h2>Average Rating per Genre</h2>
+			<canvas id="ratingChart"></canvas>
+		</section>
+	</main>
+
+    <!-- ==================== FOOTER ==================== -->
+	<footer>
+		<p>&copy; 2026. Web Programming. All rights reserved.</p>
+	</footer>
+	<script src="/js/graph.js"></script>
+
+</body>
